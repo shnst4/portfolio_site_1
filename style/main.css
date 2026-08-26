@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+html {
+  box-sizing: border-box;
+}
+*,
+*::before,
+*::after {
+  box-sizing: inherit; /*передаем всем элементам и псевдоэлементам информацию о ширине*/
+}
+body {
+  margin: 0; /*сброс отступов*/
+}
+.container {
+  /*центральный контейнер для контента страницы*/
+  width: 100%; /*растягивает во всю ширину*/
+  max-width: 1440px;
+  margin: 0 auto; /*выравнивание по центру*/
+}
+
+.header {
+  height: 768px;
+  background-image: url(/portfolio_site_1/img/header.png);
+  background-size: cover; /*заполним фоновым изображением весь блок*/
+
+  padding-top: 41px; /*добавим отступ сверху*/
+}
+.header_logo {
+  display: block;
+  margin: 0 auto;
+  height: 40px;
+  width: 669px;
+
+  margin-bottom: 290px;
+}
+.h1 {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-size: 60px;
+  letter-spacing: 5.71px;
+  color: #ffffff;
+  text-align: center; /*тексты выравниваем по центру именно так*/
+  margin-bottom: 0;
+}
+.h2 {
+  margin-top: 0;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 220px;
+}
+.h3 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 11px;
+  color: #ffffff;
+  letter-spacing: 4px;
+  text-align: center;
+  padding-bottom: 71px;
+}
