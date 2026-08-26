@@ -60,3 +60,28 @@ body {
   text-align: center;
   padding-bottom: 71px;
 }
+
+.navbar {
+  height: 65px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.navbar_logo {
+  height: 18px;
+  width: 80px;
+}
+.menu {
+  display: flex;
+  gap: 40px;
+  font-family: "Open Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.1px;
+  color: #48555b;
+}
+
+.menu div:hover {
+  color: #00a4e5;
+  cursor: pointer;
+}
